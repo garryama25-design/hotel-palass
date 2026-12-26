@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chambre Standard - Hôtel Palas</title>
+    <link rel="stylesheet" href="chambre.css">
+</head>
+<body>
+    <main class="room-page">
+        <a class="back-link" href="index.html" aria-label="Retour à la page d'accueil">&larr; Retour</a>
+        <section class="room-card" aria-labelledby="room-title">
+            <div class="room-image">
+                <img src="imag/chambre 3.jpeg" alt="Chambre Standard de l'Hôtel Palas">
+                <span class="room-badge">Confort essentiel</span>
+            </div>
+            <div class="room-content">
+                <p class="room-category">Hôtel Palas</p>
+                <h1 id="room-title">Chambre Standard</h1>
+                <p class="room-description">Une chambre pratique et chaleureuse, idéale pour un séjour en couple ou en déplacement professionnel.</p>
+                <ul class="room-details" aria-label="Caractéristiques de la chambre">
+                    <li><strong>2 personnes</strong><span>Capacité</span></li>
+                    <li><strong>25 m²</strong><span>Surface</span></li>
+                    <li><strong>Lit queen-size</strong><span>Couchage</span></li>
+                </ul>
+                <h2>Équipements</h2>
+                <div class="amenities">
+                    <span>Wi-Fi gratuit</span>
+                    <span>Climatisation</span>
+                    <span>Petit-déjeuner</span>
+                    <span>Salle de bain privée</span>
+                </div>
+                <div class="booking">
+                    <p><small>À partir de</small><strong>80 € <span>/ nuit</span></strong></p>
+                </div>
+                <form class="reservation-form" action="#" method="post">
+                    <h2>Formulaire d'enregistrement</h2>
+                    <div class="form-grid">
+                        <label>Nom<input type="text" name="nom" required></label>
+                        <label>Prénom<input type="text" name="prenom" required></label>
+                        <label>Téléphone<input type="tel" name="telephone" required></label>
+                        <label>E-mail<input type="email" name="email" required></label>
+                        <label>Arrivée<input type="date" name="arrivee" required></label>
+                        <label>Départ<input type="date" name="depart" required></label>
+                        <label>Voyageurs<select name="voyageurs"><option>1 personne</option><option>2 personnes</option><option>3 personnes</option><option>4 personnes</option></select></label>
+                    </div>
+                    <label>Message<textarea name="message" rows="3" placeholder="Demandes particulières"></textarea></label>
+                    <button type="submit">Enregistrer la réservation</button>
+                </form>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

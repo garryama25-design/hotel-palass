@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Hôtel Palas - 5 étoiles</title>
+</head>
+<body>
+    <div id="bloc1">
+        <header class="site-header">
+            <div class="container nav-wrap">
+                <a class="logo" href="#bloc1">Hôtel Palas</a>
+                <button class="hamburger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+                    <a href="#bloc1">Accueil</a>
+                    <a href="#bloc2">Services</a>
+                    <a href="#bloc3">À propos</a>
+                    <a href="#bloc4">Témoignages</a>
+                </nav>
+            </div>
+        </header>
+        <div class="header">
+            <div class="container">
+                <h1>Nous vous accueillons avec plaisir <br> dans notre hôtel <span>5 étoiles</span></h1>
+                <p>Profitez de notre service exceptionnel et de nos installations de qualité supérieure.</p>
+                <a href="#bloc2">Réserver une chambre adaptée à vos besoins</a>
+            </div>
+        </div>
+    </div>
+    <div id="bloc2">
+        <div class="container">
+            <center>
+               <h2>Nos <span>Services</span></h2> 
+            </center>
+        
+            <div class="service">
+                <div class="card">
+                    <img src="imag/chambre 3.jpeg" alt="">
+                    <div class="contenu">
+                        <h3>Chambres standard </h3>
+                        <h4>Description de la chambre standard.</h4>
+                        <p>Nous disposons de chambres standard confortables et bien équipées.</p>
+                        <a href="chambr1.html">Chambre 1</a>
+
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="imag/chambre1.jpeg" alt="">
+                    <div class="contenu">
+                        <h3>Chambres Deluxe</h3>
+                        <p>Description de la chambre deluxe.</p>
+                        <p>Nous disposons de chambres deluxe spacieuses et bien équipées.</p>
+                        <a href="chambr2.html">Chambre 2</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="imag/chambre2.jpeg" alt="">
+                    <div class="contenu">
+                        <h3>Chambre suite</h3>
+                        <p>Description de la chambre suite.</p>
+                        <p>Nous disposons de chambres suites luxueuses et bien spacieuses.</p>
+                        <a href="chambr3.html">Chambre 3</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="bloc3">
+        <div class="container">
+            <div class="Apropos">
+                   <img src="imag/a6.jpeg" alt="Intérieur de l'hôtel" id="img1">
+                   <img src="imag/a 5.jpeg" alt="Salon de l'hôtel" id="img2">
+                   <div class="ap-text">
+                   <h2>À propos de nos services</h2>
+                   <p>Nous sommes un établissement hôtelier de prestige, situé dans le cœur de la ville de muanda, offrant un service exceptionnel et des installations de qualité supérieure.</p>
+                   <p>Nous disposons d'une équipe de professionnels dédiés à vous offrir une expérience inoubliable.</p>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="bloc4">
+        <div class="container">
+            <h1>Témoignages</h1>
+            <p>J'ai passé un séjour exceptionnel dans cet hôtel 5 étoiles.<br> Dès mon arrivée, j'ai été accueilli avec beaucoup de professionnalisme et de gentillesse par le personnel.</p>
+            <p>Les chambres sont magnifiques, spacieuses, propres et très confortables.<br> Le restaurant propose des plats délicieux et variés, tandis que le service est irréprochable.</p>
+            <p>J'ai particulièrement apprécié la piscine, le spa et l'ambiance luxueuse de l'établissement.</p>
+            <p>C'est sans aucun doute l'un des meilleurs hôtels dans lesquels j'ai séjourné. Je recommande vivement cet établissement à toute personne recherchant le confort, le luxe et l'excellence.</p>
+            <a class="footer-return" href="decouvrire .html">decouvrire L'Hôtel Palas</a> 
+        </div>
+    </div>
+
+    
+
+
+
+
+
+
+    <script>
+        const menuButton = document.querySelector(".hamburger");
+        const mainNav = document.querySelector(".main-nav");
+
+        function setMenu(open) {
+            menuButton.setAttribute("aria-expanded", String(open));
+            menuButton.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu");
+            mainNav.classList.toggle("is-open", open);
+            document.body.classList.toggle("menu-open", open);
+        }
+
+        menuButton.addEventListener("click", () => {
+            setMenu(menuButton.getAttribute("aria-expanded") !== "true");
+        });
+
+        mainNav.querySelectorAll("a").forEach((link) => {
+            link.addEventListener("click", () => setMenu(false));
+        });
+
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "Escape") setMenu(false);
+        });
+
+        window.addEventListener("resize", () => {
+            if (window.innerWidth > 700) setMenu(false);
+        });
+    </script>
+</body>
+</html>
